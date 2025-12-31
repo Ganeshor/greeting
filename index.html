@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy New Year Shivani</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            z-index: 2;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 60px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            color: #e91e63;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -150px;
+            width: 60px;
+            height: 80px;
+            border-radius: 50%;
+            animation: fly 8s linear infinite;
+        }
+
+        .balloon::after {
+            content: "";
+            position: absolute;
+            width: 2px;
+            height: 40px;
+            background: #fff;
+            top: 80px;
+            left: 50%;
+        }
+
+        .b1 { left: 10%; background: #ff4d4d; animation-delay: 0s; }
+        .b2 { left: 30%; background: #ffd633; animation-delay: 2s; }
+        .b3 { left: 50%; background: #4dd2ff; animation-delay: 4s; }
+        .b4 { left: 70%; background: #b366ff; animation-delay: 1s; }
+        .b5 { left: 90%; background: #4dff88; animation-delay: 3s; }
+
+        @keyframes fly {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-120vh);
+                opacity: 0;
+            }
+        }
+
+        .year {
+            font-size: 40px;
+            color: #ff9800;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Balloons -->
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+    <div class="balloon b5"></div>
+
+    <!-- Greeting Card -->
+    <div class="card">
+        <h1>🎉 Happy New Year 🎉</h1>
+        <div class="year">2026 ✨</div>
+        <h2>Hello Shivani 💖</h2>
+        <p>
+            May this New Year bring you happiness, success,<br>
+            good health, and countless smiles.<br><br>
+            Keep shining and chasing your dreams 🌟
+        </p>
+    </div>
+
+</body>
+</html>
